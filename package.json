@@ -1,0 +1,47 @@
+{
+  "name": "bb-plugin-bloodterm",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Draws bb's terminals with bloodterm, a terminal made for touchscreens.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luiscleto/bb-plugin-bloodterm.git"
+  },
+  "keywords": [
+    "bb-plugin",
+    "terminal",
+    "touch",
+    "mobile",
+    "android",
+    "copy-paste"
+  ],
+  "engines": {
+    "bb": ">=0.0",
+    "bbPluginSdk": ">=0.6.333"
+  },
+  "bb": {
+    "name": "Bloodterm",
+    "description": "Select, copy and paste terminal text on your phone, with handles to drag, links to tap and a row of terminal keys.",
+    "branding": {
+      "icon": "Terminal"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "bbMarketplace": {
+    "category": "command-line",
+    "screenshots": [
+      "./screenshots/phone.png"
+    ]
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.341",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "typescript": "7.1.2"
+  },
+  "dependencies": {
+    "bloodterm": "^0.7.0"
+  }
+}

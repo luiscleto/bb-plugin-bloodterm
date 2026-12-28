@@ -1,0 +1,11 @@
+.bloodterm-bb { display: flex; flex-direction: column; height: 100%; min-height: 0; }
+.bloodterm-bb-text { position: relative; flex: 1; min-height: 0; }
+.bloodterm-bb-text > div { height: 100%; }
+.bloodterm-bb-text > p { position: absolute; top: 8px; right: 12px; margin: 0; padding: 2px 8px; border-radius: 6px; font-size: 12px; background: Canvas; color: CanvasText; pointer-events: none; }
+.bloodterm-bb-text > button { position: absolute; bottom: 8px; right: 12px; min-height: 32px; padding: 0 12px; border-radius: 6px; font-size: 13px; background: Canvas; color: CanvasText; border: 1px solid color-mix(in srgb, CanvasText 25%, Canvas); }
+.bloodterm-bb-keys { display: none; }
+@media (pointer: coarse) {
+  .bloodterm-bb-keys { display: flex; }
+  .bloodterm-bb-keys button { flex: 1; min-width: 0; height: 44px; font: 13px ui-monospace, monospace; touch-action: manipulation; }
+  .bloodterm-bb-keys button:active, .bloodterm-bb-keys button[aria-pressed=true] { background: color-mix(in srgb, currentColor 18%, transparent); }
+}
