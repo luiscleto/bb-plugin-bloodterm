@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-bloodterm",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Draws bb's terminals with bloodterm, a terminal made for touchscreens.",
   "license": "MIT",
@@ -42,6 +42,6 @@
     "typescript": "7.1.2"
   },
   "dependencies": {
-    "bloodterm": "^0.7.0"
+    "bloodterm": "^0.7.2"
   }
 }
